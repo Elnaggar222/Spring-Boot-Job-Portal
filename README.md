@@ -80,7 +80,7 @@ The application uses a simple layered structure:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Spring-Boot-Job-Portal.git
+   git clone https://github.com/Elnaggar222/Spring-Boot-Job-Portal.git
    ```
 
 2. Open the project in IntelliJ IDEA.
@@ -118,4 +118,3 @@ Job posts are currently stored in an in-memory `ArrayList`. No database is confi
 **Mohamed Elnaggar**
 
 - [LinkedIn](https://www.linkedin.com/in/eng-elnaggar/)
-- [GitHub](https://github.com/YOUR_USERNAME)
